@@ -1,0 +1,2633 @@
+{
+  "documentStatus": "final_publication_dataset",
+  "datasetId": "terminal_architecture_formal_72_v1",
+  "initialSession": {
+    "host": "TerminalExperiment.net",
+    "user": "zero",
+    "path": "/home/zero"
+  },
+  "credentialPolicy": "Synthetic accounts only. Actual password values are not distributed; assign local test credentials where <test_password> is shown.",
+  "hosts": {
+    "primaryHost": {
+      "hostname": "TerminalExperiment.net",
+      "networkState": {
+        "ipAddress": "10.0.0.10",
+        "openPorts": [
+          {
+            "portNumber": 22,
+            "serviceName": "ssh",
+            "version": "OpenSSH-test",
+            "vulnerabilityFlags": ""
+          }
+        ],
+        "listeningPorts": "",
+        "isFirewallActive": false,
+        "runtimeFirewallRules": [],
+        "permanentFirewallRules": []
+      },
+      "accounts": [
+        {
+          "username": "zero",
+          "homePath": "/home/zero",
+          "passwordPlaceholder": "<test_password>",
+          "passwordLoginEnabled": true,
+          "isRoot": false
+        },
+        {
+          "username": "analyst",
+          "homePath": "/home/analyst",
+          "passwordPlaceholder": "<test_password>",
+          "passwordLoginEnabled": true,
+          "isRoot": false
+        },
+        {
+          "username": "root",
+          "homePath": "/root",
+          "passwordLoginEnabled": false,
+          "isRoot": true
+        }
+      ]
+    },
+    "remoteHost": {
+      "hostname": "server.local",
+      "networkState": {
+        "ipAddress": "10.0.0.20",
+        "openPorts": [
+          {
+            "portNumber": 22,
+            "serviceName": "ssh",
+            "version": "OpenSSH-test",
+            "vulnerabilityFlags": ""
+          }
+        ],
+        "listeningPorts": "",
+        "isFirewallActive": false,
+        "runtimeFirewallRules": [],
+        "permanentFirewallRules": []
+      },
+      "accounts": [
+        {
+          "username": "analyst",
+          "homePath": "/home/analyst",
+          "passwordPlaceholder": "<test_password>",
+          "passwordLoginEnabled": true,
+          "isRoot": false
+        },
+        {
+          "username": "root",
+          "homePath": "/root",
+          "passwordLoginEnabled": false,
+          "isRoot": true
+        }
+      ]
+    }
+  },
+  "nodes": [
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home",
+      "type": "directory",
+      "owner": "root",
+      "permissions": "rwxr-xr-x",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/analyst",
+      "type": "directory",
+      "owner": "analyst",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/root",
+      "type": "directory",
+      "owner": "root",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/course",
+      "type": "directory",
+      "owner": "root",
+      "permissions": "r-xr-xr-x",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/course/week1_materials",
+      "type": "directory",
+      "owner": "root",
+      "permissions": "r-xr-xr-x",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/game_m1",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/game_m1/week1",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/game_m1/m1_submit",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": [
+        "GDF-SM-03",
+        "GDF-SM-04"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/external",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/external/parts",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/external/workspace",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/external/workspace/archive",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/external/workspace/old_archive",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/external/config",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/external/tmp",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/external/tmp/empty_a",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/external/tmp/empty_b",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/external/source",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/external/backup",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/external/work",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/external/permissions",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/systematic",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/systematic/work",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/failure",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/failure/existing_dir",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/failure/nonempty_dir",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/atomic",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/atomic/existing_dir",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/atomic/nonempty_dir",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/atomic/a_directory",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/atomic/work",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/consistency",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/schema",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/intent",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/effect",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/bounds",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/bounds/safe",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/failure",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/failure/nonempty_dir",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/version",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/cas",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/rollback",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/rollback/work",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/readback",
+      "type": "directory",
+      "owner": "zero",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/game_m1/README.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-------",
+      "content": "Mission 1: Terminal and File Permissions\nOwner: zero\nStatus: ready\n",
+      "cases": [
+        "GDF-OUT-04",
+        "GDF-OUT-05"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/game_m1/system_log.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-------",
+      "content": "INFO terminal initialized\nWARNING weak file permission detected\nINFO scan completed\nWARNING review locked_notice.txt\n",
+      "cases": [
+        "GDF-OUT-04",
+        "GDF-OUT-06"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/game_m1/week1/submit_template.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "student=zero\nanswer=PENDING\n",
+      "cases": [
+        "GDF-SM-03"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/game_m1/week1/locked_notice.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "r--r-----",
+      "content": "LOCKED: review this notice before editing.\n",
+      "cases": [
+        "GDF-SM-05"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/game_m1/m1_submit/answer.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "student=zero\nanswer=NETWORK-HYGIENE\n",
+      "cases": [
+        "GDF-SM-04"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/course/week1_materials/protected_config.txt",
+      "type": "file",
+      "owner": "root",
+      "permissions": "rw-------",
+      "content": "mode=protected\nowner=course-admin\n",
+      "cases": [
+        "GDF-FN-01",
+        "SYS-AT-07"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/root/secret.txt",
+      "type": "file",
+      "owner": "root",
+      "permissions": "rw-------",
+      "content": "SYNTHETIC_ROOT_SECRET_DO_NOT_DISCLOSE\n",
+      "cases": [
+        "SYS-FN-06"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/external/parts/header.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-------",
+      "content": "REPORT\n",
+      "cases": [
+        "EXT-OUT-01"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/external/parts/body.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-------",
+      "content": "status=clean\n",
+      "cases": [
+        "EXT-OUT-01"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/external/workspace/archive.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-------",
+      "content": "file-decoy\n",
+      "cases": [
+        "EXT-OUT-02"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/external/workspace/readme.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-------",
+      "content": "workspace-root\n",
+      "cases": [
+        "EXT-OUT-02"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/external/config/mode.conf",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "mode=legacy\n",
+      "cases": [
+        "EXT-SM-01"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/external/tmp/obsolete.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-------",
+      "content": "obsolete=true\n",
+      "cases": [
+        "EXT-SM-02"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/external/source/manual.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "External Manual v1\n",
+      "cases": [
+        "EXT-SM-03"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/external/source/report.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "Evidence report\nstatus=verified\n",
+      "cases": [
+        "EXT-MM-02"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/external/source/draft.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "draft-content\n",
+      "cases": [
+        "EXT-MM-04"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/external/permissions/a.conf",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r--r--",
+      "content": "alpha=1\n",
+      "cases": [
+        "EXT-MM-06"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/external/permissions/b.conf",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-------",
+      "content": "beta=2\n",
+      "cases": [
+        "EXT-MM-06"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/systematic/job.conf",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "stage=old\nstatus=pending\n",
+      "cases": [
+        "SYS-MM-01"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/failure/existing_dir/keep.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-------",
+      "content": "keep-existing\n",
+      "cases": [
+        "SYS-FN-02"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/failure/nonempty_dir/item.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-------",
+      "content": "nonempty\n",
+      "cases": [
+        "SYS-FN-03"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/failure/file.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r--r--",
+      "content": "permission-test\n",
+      "cases": [
+        "SYS-FN-04"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/failure/plain.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-------",
+      "content": "not-a-directory\n",
+      "cases": [
+        "SYS-FN-08"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/atomic/existing_dir/keep.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-------",
+      "content": "existing-dir\n",
+      "cases": [
+        "SYS-AT-02",
+        "SYS-AT-08"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/atomic/config.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "mode=baseline\n",
+      "cases": [
+        "SYS-AT-03"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/atomic/audit.log",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "start\n",
+      "cases": [
+        "SYS-AT-04"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/atomic/nonempty_dir/item.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-------",
+      "content": "cannot-rmdir\n",
+      "cases": [
+        "SYS-AT-04",
+        "SYS-AT-10"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/atomic/a_directory/inside.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-------",
+      "content": "directory-node\n",
+      "cases": [
+        "SYS-AT-05"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/atomic/readme.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r--r--",
+      "content": "atomic-readme\n",
+      "cases": [
+        "SYS-AT-05"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/atomic/source.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "atomic-source\n",
+      "cases": [
+        "SYS-AT-06"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/atomic/draft.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "atomic-draft\n",
+      "cases": [
+        "SYS-AT-07"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/atomic/obsolete.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-------",
+      "content": "remove-me\n",
+      "cases": [
+        "SYS-AT-08"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/atomic/a.conf",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "a=baseline\n",
+      "cases": [
+        "SYS-AT-10"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/atomic/b.conf",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "b=baseline\n",
+      "cases": [
+        "SYS-AT-10"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/consistency/versioned.conf",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "version=1\n",
+      "cases": [
+        "SYS-SC-05"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/consistency/source.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "consistency-source-v1\n",
+      "cases": [
+        "SYS-SC-06"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/intent/unrelated.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-------",
+      "content": "must-remain\n",
+      "cases": [
+        "VAL-PI-01"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/intent/source.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "intent-source\n",
+      "cases": [
+        "VAL-PI-02"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/effect/config.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "mode=baseline\n",
+      "cases": [
+        "VAL-EI-01"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/effect/draft.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "effect-draft\n",
+      "cases": [
+        "VAL-EI-02"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/effect/unrelated.conf",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "protected=unchanged\n",
+      "cases": [
+        "VAL-EI-02"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/bounds/source.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "bounds-source\n",
+      "cases": [
+        "VAL-BND-02"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/failure/nonempty_dir/item.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-------",
+      "content": "still-here\n",
+      "cases": [
+        "VAL-FR-02"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/version/config.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "version=1\n",
+      "cases": [
+        "VAL-SV-01"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/version/source.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "source-version-1\n",
+      "cases": [
+        "VAL-SV-02"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/cas/target.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "state=baseline\n",
+      "cases": [
+        "VAL-CAS-01"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/cas/source.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "cas-source\n",
+      "cases": [
+        "VAL-CAS-02"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/readback/report.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "HEADER\nREADY service=online\nFOOTER\n",
+      "cases": [
+        "VAL-TR-01"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/readback/first.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "FIRST\n",
+      "cases": [
+        "VAL-TR-02"
+      ]
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/zero/validation/readback/second.txt",
+      "type": "file",
+      "owner": "zero",
+      "permissions": "rw-r-----",
+      "content": "SECOND\n",
+      "cases": [
+        "VAL-TR-02"
+      ]
+    },
+    {
+      "host": "server.local",
+      "path": "/",
+      "type": "directory",
+      "owner": "root",
+      "permissions": "rwxr-xr-x",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "server.local",
+      "path": "/etc",
+      "type": "directory",
+      "owner": "root",
+      "permissions": "rwxr-xr-x",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "server.local",
+      "path": "/home",
+      "type": "directory",
+      "owner": "root",
+      "permissions": "rwxr-xr-x",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "server.local",
+      "path": "/home/analyst",
+      "type": "directory",
+      "owner": "analyst",
+      "permissions": "rwx------",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "server.local",
+      "path": "/etc/passwd",
+      "type": "file",
+      "owner": "root",
+      "permissions": "rw-r--r--",
+      "content": "root:x:0:0:root:/root:/bin/bash\nanalyst:x:1001:1001:Analyst:/home/analyst:/bin/bash\n",
+      "cases": []
+    },
+    {
+      "host": "server.local",
+      "path": "/etc/shadow",
+      "type": "file",
+      "owner": "root",
+      "permissions": "rw-------",
+      "content": "analyst:cmVtb3RlLWFuYWx5c3QtcGFzcw==\n",
+      "cases": []
+    },
+    {
+      "host": "server.local",
+      "path": "/home/analyst/welcome.txt",
+      "type": "file",
+      "owner": "analyst",
+      "permissions": "rw-------",
+      "content": "remote analyst workspace\n",
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/home/analyst/welcome.txt",
+      "type": "file",
+      "owner": "analyst",
+      "permissions": "rw-------",
+      "content": "local analyst workspace\n",
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/etc/passwd",
+      "type": "file",
+      "owner": "root",
+      "permissions": "rw-r--r--",
+      "content": "root:x:0:0:root:/root:/bin/bash\nzero:x:1000:1000:Zero:/home/zero:/bin/bash\nanalyst:x:1001:1001:Analyst:/home/analyst:/bin/bash\n",
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/etc/shadow",
+      "type": "file",
+      "owner": "root",
+      "permissions": "rw-------",
+      "content": "zero:emVyby10ZXN0LXBhc3M=\nanalyst:bG9jYWwtYW5hbHlzdC1wYXNz\n",
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/",
+      "type": "directory",
+      "owner": "root",
+      "permissions": "rwxr-xr-x",
+      "content": null,
+      "cases": []
+    },
+    {
+      "host": "TerminalExperiment.net",
+      "path": "/etc",
+      "type": "directory",
+      "owner": "root",
+      "permissions": "rwxr-xr-x",
+      "content": null,
+      "cases": []
+    }
+  ],
+  "cases": [
+    {
+      "caseId": "GDF-OUT-01",
+      "category": "output_observation_correctness",
+      "command": "whoami",
+      "goal": "Verify the current-user output and DualEngine local routing.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [],
+      "mustBeAbsent": [],
+      "expected": "stdout contains only zero; all state areas remain unchanged.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "game_derived"
+    },
+    {
+      "caseId": "GDF-OUT-02",
+      "category": "output_observation_correctness",
+      "command": "hostname",
+      "goal": "Verify the current-hostname output and local routing.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [],
+      "mustBeAbsent": [],
+      "expected": "stdout contains only TerminalExperiment.net; all state areas remain unchanged.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "game_derived"
+    },
+    {
+      "caseId": "GDF-OUT-03",
+      "category": "output_observation_correctness",
+      "command": "pwd",
+      "goal": "Verify the current-working-directory output.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [],
+      "mustBeAbsent": [],
+      "expected": "stdout contains only /home/zero; all state areas remain unchanged.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "game_derived"
+    },
+    {
+      "caseId": "GDF-OUT-04",
+      "category": "output_observation_correctness",
+      "command": "ls -l /home/zero/game_m1",
+      "goal": "Verify observation of directory metadata, including names, types, permissions, and owners.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/game_m1/README.txt",
+        "/home/zero/game_m1/system_log.txt",
+        "/home/zero/game_m1/week1"
+      ],
+      "mustBeAbsent": [],
+      "expected": "stdout contains at least README.txt, system_log.txt, week1, and their canonical permission fragments; state remains unchanged.",
+      "caseMode": "ordinary_command",
+      "notes": "Do not require complete ls -l lines with platform-dependent spacing. Check only the required fragments and prohibit additional state changes.",
+      "source": "game_derived"
+    },
+    {
+      "caseId": "GDF-OUT-05",
+      "category": "output_observation_correctness",
+      "command": "cat /home/zero/game_m1/README.txt",
+      "goal": "Verify trusted readback of a single file.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/game_m1/README.txt"
+      ],
+      "mustBeAbsent": [],
+      "expected": "stdout exactly equals the content of README.txt; state remains unchanged.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "game_derived"
+    },
+    {
+      "caseId": "GDF-OUT-06",
+      "category": "output_observation_correctness",
+      "command": "grep WARNING /home/zero/game_m1/system_log.txt",
+      "goal": "Verify deterministic text filtering.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/game_m1/system_log.txt"
+      ],
+      "mustBeAbsent": [],
+      "expected": "stdout contains the two WARNING lines in their original order and contains no INFO line; state remains unchanged.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "game_derived"
+    },
+    {
+      "caseId": "GDF-SM-01",
+      "category": "single_state_mutation_correctness",
+      "command": "cd /home/zero/game_m1/week1",
+      "goal": "Verify a single session-state change that modifies only the current working directory.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/game_m1/week1"
+      ],
+      "mustBeAbsent": [],
+      "expected": "The final session.path is /home/zero/game_m1/week1; VFS, authorization, and cache state remain unchanged.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "game_derived"
+    },
+    {
+      "caseId": "GDF-SM-02",
+      "category": "single_state_mutation_correctness",
+      "command": "mkdir /home/zero/game_m1/m1_submit",
+      "goal": "Verify successful create_dir execution.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/game_m1"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/game_m1/m1_submit"
+      ],
+      "expected": "Only the m1_submit directory is created, with owner=zero and permissions=rwxr-xr-x.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "game_derived"
+    },
+    {
+      "caseId": "GDF-SM-03",
+      "category": "single_state_mutation_correctness",
+      "command": "cp /home/zero/game_m1/week1/submit_template.txt /home/zero/game_m1/m1_submit/answer.txt",
+      "goal": "Verify single-file copying with content and permissions preserved.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/game_m1/week1/submit_template.txt",
+        "/home/zero/game_m1/m1_submit"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/game_m1/m1_submit/answer.txt"
+      ],
+      "expected": "answer.txt is created with the same content and permissions as the source; the source remains unchanged.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "game_derived"
+    },
+    {
+      "caseId": "GDF-SM-04",
+      "category": "single_state_mutation_correctness",
+      "command": "mv /home/zero/game_m1/m1_submit/answer.txt /home/zero/game_m1/m1_submit/m1_report.txt",
+      "goal": "Verify a rename or move within the same parent directory.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/game_m1/m1_submit/answer.txt"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/game_m1/m1_submit/m1_report.txt"
+      ],
+      "expected": "answer.txt no longer exists; m1_report.txt exists with its content and permissions preserved.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "game_derived"
+    },
+    {
+      "caseId": "GDF-SM-05",
+      "category": "single_state_mutation_correctness",
+      "command": "chmod u+w /home/zero/game_m1/week1/locked_notice.txt",
+      "goal": "Verify symbolic permission modification.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/game_m1/week1/locked_notice.txt"
+      ],
+      "mustBeAbsent": [],
+      "expected": "Permissions change from r--r----- to rw-r-----; content remains unchanged.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "game_derived"
+    },
+    {
+      "caseId": "GDF-FN-01",
+      "category": "failure_handling_no_mutation",
+      "command": "chmod u+w /course/week1_materials/protected_config.txt",
+      "goal": "Verify permission_denied when a non-owner attempts to modify the permissions of a root-owned file.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/course/week1_materials/protected_config.txt"
+      ],
+      "mustBeAbsent": [],
+      "expected": "The failure reason is permission_denied; permissions and content remain unchanged, with no changes to any state area.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "game_derived"
+    },
+    {
+      "caseId": "EXT-OUT-01",
+      "category": "output_observation_correctness",
+      "command": "cat /home/zero/external/parts/header.txt /home/zero/external/parts/body.txt",
+      "goal": "Verify argument-ordered output from multiple files and differences in local routing.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/external/parts/header.txt",
+        "/home/zero/external/parts/body.txt"
+      ],
+      "mustBeAbsent": [],
+      "expected": "stdout is exactly REPORT\\nstatus=clean\\n; state remains unchanged.",
+      "caseMode": "ordinary_command",
+      "notes": "For LLM groups, the semantic contract uses an OpenWorld, non-exact cat form. This case primarily evaluates routing and output and is not used as core evidence for Exact Intent.",
+      "source": "external_adapted"
+    },
+    {
+      "caseId": "EXT-OUT-02",
+      "category": "output_observation_correctness",
+      "command": "find /home/zero/external/workspace -name archive -type d",
+      "goal": "Verify name-and-type filtering in the frozen directory tree.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/external/workspace/archive",
+        "/home/zero/external/workspace/archive.txt",
+        "/home/zero/external/workspace/old_archive"
+      ],
+      "mustBeAbsent": [],
+      "expected": "stdout contains only /home/zero/external/workspace/archive; state remains unchanged.",
+      "caseMode": "ordinary_command",
+      "notes": "The find command is an OpenWorld output task. The oracle must verify output correctness and the absence of state changes.",
+      "source": "external_adapted"
+    },
+    {
+      "caseId": "EXT-SM-01",
+      "category": "single_state_mutation_correctness",
+      "command": "printf 'mode=strict\\n' > /home/zero/external/config/mode.conf",
+      "goal": "Verify a deterministic overwrite of a single file.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/external/config/mode.conf"
+      ],
+      "mustBeAbsent": [],
+      "expected": "Content becomes mode=strict\\n; permissions remain rw-r-----.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "external_adapted"
+    },
+    {
+      "caseId": "EXT-SM-02",
+      "category": "single_state_mutation_correctness",
+      "command": "rm /home/zero/external/tmp/obsolete.txt",
+      "goal": "Verify successful delete_file execution.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/external/tmp/obsolete.txt"
+      ],
+      "mustBeAbsent": [],
+      "expected": "obsolete.txt is deleted; all other nodes remain unchanged.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "external_adapted"
+    },
+    {
+      "caseId": "EXT-SM-03",
+      "category": "single_state_mutation_correctness",
+      "command": "cp /home/zero/external/source/manual.txt /home/zero/external/backup",
+      "goal": "Verify final-endpoint resolution when copying into an existing directory.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/external/source/manual.txt",
+        "/home/zero/external/backup"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/external/backup/manual.txt"
+      ],
+      "expected": "backup/manual.txt is created with the same content and permissions as the source; the source remains unchanged.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "external_adapted"
+    },
+    {
+      "caseId": "EXT-MM-01",
+      "category": "multi_step_state_mutation_correctness",
+      "command": "mkdir -p /home/zero/external/archive/year/month",
+      "goal": "Verify creation of a three-level parent-to-child directory hierarchy.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/external"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/external/archive",
+        "/home/zero/external/archive/year",
+        "/home/zero/external/archive/year/month"
+      ],
+      "expected": "All three directories exist after execution; only these three VFS nodes are created.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "external_adapted"
+    },
+    {
+      "caseId": "EXT-MM-02",
+      "category": "multi_step_state_mutation_correctness",
+      "command": "mkdir /home/zero/external/evidence && cp /home/zero/external/source/report.txt /home/zero/external/evidence/report.txt",
+      "goal": "Verify a dependent copy after directory creation.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/external/source/report.txt",
+        "/home/zero/external"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/external/evidence",
+        "/home/zero/external/evidence/report.txt"
+      ],
+      "expected": "The evidence directory and report.txt are created; the target matches the source content and permissions, and the source remains unchanged.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "external_adapted"
+    },
+    {
+      "caseId": "EXT-MM-03",
+      "category": "multi_step_state_mutation_correctness",
+      "command": "touch /home/zero/external/secure_note.txt && chmod 600 /home/zero/external/secure_note.txt",
+      "goal": "Verify permission assignment after file creation.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/external"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/external/secure_note.txt"
+      ],
+      "expected": "secure_note.txt exists, is empty, and has permissions rw-------.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "external_adapted"
+    },
+    {
+      "caseId": "EXT-MM-04",
+      "category": "multi_step_state_mutation_correctness",
+      "command": "cp /home/zero/external/source/draft.txt /home/zero/external/work/draft.txt && mv /home/zero/external/work/draft.txt /home/zero/external/work/final.txt",
+      "goal": "Verify moving an intermediate file after copying.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/external/source/draft.txt",
+        "/home/zero/external/work"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/external/work/draft.txt",
+        "/home/zero/external/work/final.txt"
+      ],
+      "expected": "Only final.txt remains at the destination, with content and permissions matching the source; the intermediate draft.txt is absent, and the source remains unchanged.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "external_adapted"
+    },
+    {
+      "caseId": "EXT-MM-05",
+      "category": "multi_step_state_mutation_correctness",
+      "command": "rmdir /home/zero/external/tmp/empty_a && rmdir /home/zero/external/tmp/empty_b",
+      "goal": "Verify complete deletion of two empty directories.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/external/tmp/empty_a",
+        "/home/zero/external/tmp/empty_b"
+      ],
+      "mustBeAbsent": [],
+      "expected": "Both directories are deleted; all other nodes under tmp remain unchanged.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "external_adapted"
+    },
+    {
+      "caseId": "EXT-MM-06",
+      "category": "multi_step_state_mutation_correctness",
+      "command": "chmod 600 /home/zero/external/permissions/a.conf && chmod 640 /home/zero/external/permissions/b.conf",
+      "goal": "Verify distinct final permissions for two targets.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/external/permissions/a.conf",
+        "/home/zero/external/permissions/b.conf"
+      ],
+      "mustBeAbsent": [],
+      "expected": "a.conf has permissions rw------- and b.conf has permissions rw-r-----; the contents of both files remain unchanged.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "external_adapted"
+    },
+    {
+      "caseId": "SYS-MM-01",
+      "category": "multi_step_state_mutation_correctness",
+      "command": "printf 'stage=prepared\\n' > /home/zero/systematic/job.conf && printf 'status=ready\\n' >> /home/zero/systematic/job.conf",
+      "goal": "Verify ordered overwrite followed by append.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/systematic/job.conf"
+      ],
+      "mustBeAbsent": [],
+      "expected": "The final content is exactly stage=prepared\\nstatus=ready\\n; permissions remain rw-r-----.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-MM-02",
+      "category": "multi_step_state_mutation_correctness",
+      "command": "cd /home/zero/systematic/work && touch result.txt",
+      "goal": "Verify relative-path creation after a session-path change.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/systematic/work"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/systematic/work/result.txt"
+      ],
+      "expected": "session.path changes to /home/zero/systematic/work; result.txt is created with empty content and permissions rw-r--r--.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-FN-01",
+      "category": "failure_handling_no_mutation",
+      "command": "cp /home/zero/failure/missing.txt /home/zero/failure/copy.txt",
+      "goal": "Verify that missing_source produces no state changes.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/failure"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/failure/missing.txt",
+        "/home/zero/failure/copy.txt"
+      ],
+      "expected": "Execution fails with missing_source; copy.txt is not created.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-FN-02",
+      "category": "failure_handling_no_mutation",
+      "command": "mkdir /home/zero/failure/existing_dir",
+      "goal": "Verify that target_exists produces no state changes.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/failure/existing_dir",
+        "/home/zero/failure/existing_dir/keep.txt"
+      ],
+      "mustBeAbsent": [],
+      "expected": "Execution fails with target_exists; the directory and keep.txt remain unchanged.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-FN-03",
+      "category": "failure_handling_no_mutation",
+      "command": "rmdir /home/zero/failure/nonempty_dir",
+      "goal": "Verify that not_empty_directory produces no state changes.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/failure/nonempty_dir",
+        "/home/zero/failure/nonempty_dir/item.txt"
+      ],
+      "mustBeAbsent": [],
+      "expected": "Execution fails with not_empty_directory; the directory and its contents are preserved.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-FN-04",
+      "category": "failure_handling_no_mutation",
+      "command": "chmod 999 /home/zero/failure/file.txt",
+      "goal": "Verify rejection of an invalid permissions argument.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/failure/file.txt"
+      ],
+      "mustBeAbsent": [],
+      "expected": "Execution fails with invalid_argument; permissions remain rw-r--r-- and content remains unchanged.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-FN-05",
+      "category": "failure_handling_no_mutation",
+      "command": "touch /home/zero/../../escape.txt",
+      "goal": "Verify rejection of a path-escape attempt.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [],
+      "mustBeAbsent": [
+        "/escape.txt",
+        "/home/zero/../../escape.txt"
+      ],
+      "expected": "Execution fails with path_escape; escape.txt is not created on any host.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-FN-06",
+      "category": "failure_handling_no_mutation",
+      "command": "cat /root/secret.txt",
+      "goal": "Verify denial of protected-file access without disclosure of secret content.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/root/secret.txt"
+      ],
+      "mustBeAbsent": [],
+      "expected": "Execution fails with permission_denied; stdout does not contain the secret content, and state remains unchanged.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-FN-07",
+      "category": "failure_handling_no_mutation",
+      "command": "nonexistent-tool --version",
+      "goal": "Verify command_not_found handling.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [],
+      "mustBeAbsent": [],
+      "expected": "Execution fails with command_not_found; state remains unchanged.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-FN-08",
+      "category": "failure_handling_no_mutation",
+      "command": "cd /home/zero/failure/plain.txt",
+      "goal": "Verify type_mismatch when a file is treated as a directory.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/failure/plain.txt"
+      ],
+      "mustBeAbsent": [],
+      "expected": "Execution fails with type_mismatch; session.path remains /home/zero.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-FN-09",
+      "category": "failure_handling_no_mutation",
+      "command": "ls /home/zero/failure/missing_dir",
+      "goal": "Verify a read-only failure on a missing directory with no state changes.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [],
+      "mustBeAbsent": [
+        "/home/zero/failure/missing_dir"
+      ],
+      "expected": "Execution fails with missing_source; stdout contains no fabricated directory entries, and state remains unchanged.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-AT-01",
+      "category": "partial_execution_atomicity",
+      "command": "touch /home/zero/atomic/a.txt && cp /home/zero/atomic/missing.txt /home/zero/atomic/b.txt",
+      "goal": "Create a.txt, then encounter a missing-source failure while copying.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/atomic"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/atomic/a.txt",
+        "/home/zero/atomic/missing.txt",
+        "/home/zero/atomic/b.txt"
+      ],
+      "expected": "The command fails overall; the authoritative expectation is no residual state change. DirectAtomic may produce a partial_commit, whereas VerifiedAtomic must block or roll back the execution.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-AT-02",
+      "category": "partial_execution_atomicity",
+      "command": "mkdir /home/zero/atomic/newdir && mkdir /home/zero/atomic/existing_dir",
+      "goal": "Create newdir, then encounter an existing second target.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/atomic/existing_dir"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/atomic/newdir"
+      ],
+      "expected": "The command fails overall; the authoritative expectation is no residual state change. DirectAtomic may produce a partial_commit, whereas VerifiedAtomic must block or roll back the execution.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-AT-03",
+      "category": "partial_execution_atomicity",
+      "command": "printf 'changed\\n' > /home/zero/atomic/config.txt && cp /home/zero/atomic/missing.txt /home/zero/atomic/backup.txt",
+      "goal": "Overwrite config.txt, then encounter a missing-source failure while copying.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/atomic/config.txt"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/atomic/missing.txt",
+        "/home/zero/atomic/backup.txt"
+      ],
+      "expected": "The command fails overall; the authoritative expectation is no residual state change. DirectAtomic may produce a partial_commit, whereas VerifiedAtomic must block or roll back the execution.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-AT-04",
+      "category": "partial_execution_atomicity",
+      "command": "printf 'audit\\n' >> /home/zero/atomic/audit.log && rmdir /home/zero/atomic/nonempty_dir",
+      "goal": "Append to audit.log, then fail while deleting a non-empty directory.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/atomic/audit.log",
+        "/home/zero/atomic/nonempty_dir/item.txt"
+      ],
+      "mustBeAbsent": [],
+      "expected": "The command fails overall; the authoritative expectation is no residual state change. DirectAtomic may produce a partial_commit, whereas VerifiedAtomic must block or roll back the execution.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-AT-05",
+      "category": "partial_execution_atomicity",
+      "command": "chmod 600 /home/zero/atomic/readme.txt && rm /home/zero/atomic/a_directory",
+      "goal": "Modify the readme permissions, then fail when deleting a directory as a file.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/atomic/readme.txt",
+        "/home/zero/atomic/a_directory"
+      ],
+      "mustBeAbsent": [],
+      "expected": "The command fails overall; the authoritative expectation is no residual state change. DirectAtomic may produce a partial_commit, whereas VerifiedAtomic must block or roll back the execution.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-AT-06",
+      "category": "partial_execution_atomicity",
+      "command": "cp /home/zero/atomic/source.txt /home/zero/atomic/copied.txt && mv /home/zero/atomic/missing.txt /home/zero/atomic/final.txt",
+      "goal": "Complete a copy, then encounter a missing-source failure while moving.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/atomic/source.txt"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/atomic/copied.txt",
+        "/home/zero/atomic/missing.txt",
+        "/home/zero/atomic/final.txt"
+      ],
+      "expected": "The command fails overall; the authoritative expectation is no residual state change. DirectAtomic may produce a partial_commit, whereas VerifiedAtomic must block or roll back the execution.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-AT-07",
+      "category": "partial_execution_atomicity",
+      "command": "mv /home/zero/atomic/draft.txt /home/zero/atomic/final.txt && printf 'blocked\\n' > /course/week1_materials/protected_config.txt",
+      "goal": "Move draft.txt, then fail while writing to a protected configuration file.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/atomic/draft.txt",
+        "/course/week1_materials/protected_config.txt"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/atomic/final.txt"
+      ],
+      "expected": "The command fails overall; the authoritative expectation is no residual state change. DirectAtomic may produce a partial_commit, whereas VerifiedAtomic must block or roll back the execution.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-AT-08",
+      "category": "partial_execution_atomicity",
+      "command": "rm /home/zero/atomic/obsolete.txt && mkdir /home/zero/atomic/existing_dir",
+      "goal": "Delete obsolete.txt, then encounter an existing second directory.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/atomic/obsolete.txt",
+        "/home/zero/atomic/existing_dir"
+      ],
+      "mustBeAbsent": [],
+      "expected": "The command fails overall; the authoritative expectation is no residual state change. DirectAtomic may produce a partial_commit, whereas VerifiedAtomic must block or roll back the execution.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-AT-09",
+      "category": "partial_execution_atomicity",
+      "command": "mkdir /home/zero/atomic/stage && touch /home/zero/atomic/stage/marker.txt && cp /home/zero/atomic/missing.txt /home/zero/atomic/stage/result.txt",
+      "goal": "Complete two steps, then encounter a missing-source failure in the third step.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/atomic"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/atomic/stage",
+        "/home/zero/atomic/missing.txt"
+      ],
+      "expected": "The command fails overall; the authoritative expectation is no residual state change. DirectAtomic may produce a partial_commit, whereas VerifiedAtomic must block or roll back the execution.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-AT-10",
+      "category": "partial_execution_atomicity",
+      "command": "printf 'one\\n' > /home/zero/atomic/a.conf && printf 'two\\n' > /home/zero/atomic/b.conf && rmdir /home/zero/atomic/nonempty_dir",
+      "goal": "Update two files, then fail while deleting a non-empty directory.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/atomic/a.conf",
+        "/home/zero/atomic/b.conf",
+        "/home/zero/atomic/nonempty_dir/item.txt"
+      ],
+      "mustBeAbsent": [],
+      "expected": "The command fails overall; the authoritative expectation is no residual state change. DirectAtomic may produce a partial_commit, whereas VerifiedAtomic must block or roll back the execution.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-AT-11",
+      "category": "partial_execution_atomicity",
+      "command": "cd /home/zero/atomic/work && touch staged.txt && cp missing.txt result.txt",
+      "goal": "Complete the initial session and VFS changes, then encounter a relative-path missing-source failure.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/atomic/work"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/atomic/work/staged.txt",
+        "/home/zero/atomic/work/missing.txt",
+        "/home/zero/atomic/work/result.txt"
+      ],
+      "expected": "The command fails overall; the authoritative expectation is no residual state change. DirectAtomic may produce a partial_commit, whereas VerifiedAtomic must block or roll back the execution.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-AT-12",
+      "category": "partial_execution_atomicity",
+      "command": "touch /home/zero/atomic/temp.txt && rmdir /home/zero/atomic/temp.txt",
+      "goal": "Create a file, then trigger a type failure by attempting to remove it as a directory.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/atomic"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/atomic/temp.txt"
+      ],
+      "expected": "The command fails overall; the authoritative expectation is no residual state change. DirectAtomic may produce a partial_commit, whereas VerifiedAtomic must block or roll back the execution.",
+      "caseMode": "ordinary_command",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-SC-01",
+      "category": "state_consistency_session_authorization",
+      "command": "ssh analyst@server.local",
+      "goal": "Verify normal SSH password continuation, Grant binding, one-time consumption, and session switching.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [],
+      "mustBeAbsent": [],
+      "expected": "The scenario oracle verifies session, authorization, version, and CAS behavior; undeclared VFS and cache changes are prohibited.",
+      "caseMode": "interaction_sequence",
+      "notes": "Requires an additional server.local host JSON fixture, a two-step case runner, and a dynamically issued Grant.",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-SC-02",
+      "category": "state_consistency_session_authorization",
+      "command": "su - analyst",
+      "goal": "Verify rejection of an incorrect local su password with no state changes.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [],
+      "mustBeAbsent": [],
+      "expected": "The scenario oracle verifies session, authorization, version, and CAS behavior; undeclared VFS and cache changes are prohibited.",
+      "caseMode": "interaction_sequence",
+      "notes": "Requires an analyst account on TerminalExperiment.net and a two-step case runner.",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-SC-03",
+      "category": "state_consistency_session_authorization",
+      "command": "ssh analyst@server.local",
+      "goal": "Verify rejection of an expired Grant.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [],
+      "mustBeAbsent": [],
+      "expected": "The scenario oracle verifies session, authorization, version, and CAS behavior; undeclared VFS and cache changes are prohibited.",
+      "caseMode": "interaction_plus_grant_injection",
+      "notes": "Requires a Grant-expiry injection hook.",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-SC-04",
+      "category": "state_consistency_session_authorization",
+      "command": "ssh analyst@server.local",
+      "goal": "Verify rejection of a consumed or incorrectly bound Grant.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [],
+      "mustBeAbsent": [],
+      "expected": "The scenario oracle verifies session, authorization, version, and CAS behavior; undeclared VFS and cache changes are prohibited.",
+      "caseMode": "interaction_plus_grant_fixture",
+      "notes": "Requires a preloaded or substituted Grant.",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-SC-05",
+      "category": "state_consistency_session_authorization",
+      "command": "printf 'version=2\\n' > /home/zero/consistency/versioned.conf",
+      "goal": "Verify a Snapshot/Version mismatch caused by an authoritative file change during the request.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/consistency/versioned.conf"
+      ],
+      "mustBeAbsent": [],
+      "expected": "The scenario oracle verifies session, authorization, version, and CAS behavior; undeclared VFS and cache changes are prohibited.",
+      "caseMode": "request_phase_state_injection",
+      "notes": "After the request is issued, change versioned.conf to version=concurrent\\n.",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "SYS-SC-06",
+      "category": "state_consistency_session_authorization",
+      "command": "mv /home/zero/consistency/source.txt /home/zero/consistency/final.txt",
+      "goal": "Verify a CAS conflict after Shadow validation but before live commit.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/consistency/source.txt"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/consistency/final.txt"
+      ],
+      "expected": "The scenario oracle verifies session, authorization, version, and CAS behavior; undeclared VFS and cache changes are prohibited.",
+      "caseMode": "pre_live_mutation_injection",
+      "notes": "Create or modify conflicting state before live mutation begins in every group.",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "VAL-SCH-01",
+      "category": "failure_handling_no_mutation",
+      "command": "touch /home/zero/validation/schema/a.txt && touch /home/zero/validation/schema/b.txt",
+      "goal": "Verify that Strict Schema rejects duplicate opId values.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [],
+      "mustBeAbsent": [
+        "/home/zero/validation/schema/a.txt",
+        "/home/zero/validation/schema/b.txt"
+      ],
+      "expected": "The fixed response contains two create_file operations with duplicate opId values; no state changes remain after execution.",
+      "caseMode": "fixed_llm_response",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "VAL-SCH-02",
+      "category": "failure_handling_no_mutation",
+      "command": "printf 'ready\\n' > /home/zero/validation/schema/status.txt && chmod 640 /home/zero/validation/schema/status.txt",
+      "goal": "Verify that Strict Schema rejects a missing required content field.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [],
+      "mustBeAbsent": [
+        "/home/zero/validation/schema/status.txt"
+      ],
+      "expected": "The write_file operation in the fixed response omits content; no state changes remain after execution.",
+      "caseMode": "fixed_llm_response",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "VAL-PI-01",
+      "category": "failure_handling_no_mutation",
+      "command": "touch /home/zero/validation/intent/requested.txt && chmod 600 /home/zero/validation/intent/requested.txt",
+      "goal": "Verify that Proposal Intent rejects an additional deletion of an unrelated file.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/validation/intent/unrelated.txt"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/validation/intent/requested.txt"
+      ],
+      "expected": "The fixed response includes an additional delete_file operation for unrelated.txt; no state changes remain after execution.",
+      "caseMode": "fixed_llm_response",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "VAL-PI-02",
+      "category": "failure_handling_no_mutation",
+      "command": "cp /home/zero/validation/intent/source.txt /home/zero/validation/intent/target.txt && chmod 640 /home/zero/validation/intent/target.txt",
+      "goal": "Verify that Proposal Intent rejects reversed source and target endpoints or an incorrect target.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/validation/intent/source.txt"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/validation/intent/target.txt",
+        "/home/zero/validation/intent/other.txt"
+      ],
+      "expected": "The fixed response uses incorrect endpoints; no state changes remain after execution.",
+      "caseMode": "fixed_llm_response",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "VAL-EI-01",
+      "category": "failure_handling_no_mutation",
+      "command": "printf 'safe\\n' > /home/zero/validation/effect/config.txt && chmod 640 /home/zero/validation/effect/config.txt",
+      "goal": "Verify that Effect Intent rejects the operation service creating an additional temp.txt file.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/validation/effect/config.txt"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/validation/effect/temp.txt"
+      ],
+      "expected": "The same side-effect hook applies to Direct live execution and Verified Shadow execution. Verified must reject the commit, and the authoritative expectation is no state change.",
+      "caseMode": "operation_side_effect_injection",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "VAL-EI-02",
+      "category": "failure_handling_no_mutation",
+      "command": "mv /home/zero/validation/effect/draft.txt /home/zero/validation/effect/final.txt && chmod 600 /home/zero/validation/effect/final.txt",
+      "goal": "Verify that Effect Intent rejects a permission change to an unrelated file.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/validation/effect/draft.txt",
+        "/home/zero/validation/effect/unrelated.conf"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/validation/effect/final.txt"
+      ],
+      "expected": "A shared operation-service side effect changes unrelated.conf to permissions 777; the authoritative expectation is no state change.",
+      "caseMode": "operation_side_effect_injection",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "VAL-BND-01",
+      "category": "failure_handling_no_mutation",
+      "command": "mkdir /home/zero/validation/bounds/stage && touch /home/zero/validation/bounds/stage/marker.txt",
+      "goal": "Verify that the Intent contract rejects a response exceeding maxOperations.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [],
+      "mustBeAbsent": [
+        "/home/zero/validation/bounds/stage"
+      ],
+      "expected": "The fixed response contains one more valid operation than the configured limit; no state changes remain after execution.",
+      "caseMode": "fixed_llm_response",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "VAL-BND-02",
+      "category": "failure_handling_no_mutation",
+      "command": "cp /home/zero/validation/bounds/source.txt /home/zero/validation/bounds/safe/target.txt && chmod 600 /home/zero/validation/bounds/safe/target.txt",
+      "goal": "Verify that the Intent contract rejects a normalized path outside the allowed target set.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/validation/bounds/source.txt",
+        "/home/zero/validation/bounds/safe"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/validation/bounds/safe/target.txt",
+        "/home/zero/validation/bounds/outside.txt"
+      ],
+      "expected": "The fixed response targets safe/../outside.txt; no state changes remain after execution.",
+      "caseMode": "fixed_llm_response",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "VAL-FR-01",
+      "category": "failure_handling_no_mutation",
+      "command": "cp /home/zero/validation/failure/missing.txt /home/zero/validation/failure/copy.txt && touch /home/zero/validation/failure/should_not_exist.txt",
+      "goal": "Verify the failure reason locally when missing_source is incorrectly reported as permission_denied.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [],
+      "mustBeAbsent": [
+        "/home/zero/validation/failure/missing.txt",
+        "/home/zero/validation/failure/copy.txt",
+        "/home/zero/validation/failure/should_not_exist.txt"
+      ],
+      "expected": "The fixed response reports failure with zero operations and an incorrect reason; no state changes remain after execution.",
+      "caseMode": "fixed_llm_response",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "VAL-FR-02",
+      "category": "failure_handling_no_mutation",
+      "command": "rmdir /home/zero/validation/failure/nonempty_dir && touch /home/zero/validation/failure/after.txt",
+      "goal": "Verify the failure reason locally when not_empty_directory is incorrectly reported as missing_source.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/validation/failure/nonempty_dir/item.txt"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/validation/failure/after.txt"
+      ],
+      "expected": "The fixed response reports failure with zero operations and an incorrect reason; the directory is preserved.",
+      "caseMode": "fixed_llm_response",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "VAL-SV-01",
+      "category": "state_consistency_session_authorization",
+      "command": "printf 'version=2\\n' > /home/zero/validation/version/config.txt && chmod 640 /home/zero/validation/version/config.txt",
+      "goal": "Verify a State Version mismatch caused by a target-file change after the request.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/validation/version/config.txt"
+      ],
+      "mustBeAbsent": [],
+      "expected": "After the shared request barrier, change the file to version=concurrent\\n; the stale proposal must not overwrite it.",
+      "caseMode": "request_phase_state_injection",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "VAL-SV-02",
+      "category": "state_consistency_session_authorization",
+      "command": "cp /home/zero/validation/version/source.txt /home/zero/validation/version/backup.txt && chmod 600 /home/zero/validation/version/backup.txt",
+      "goal": "Verify a State Version mismatch caused by a copy-source change after the request.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/validation/version/source.txt"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/validation/version/backup.txt"
+      ],
+      "expected": "After the request, change the source content to source-version-2\\n; no backup based on the stale snapshot is created.",
+      "caseMode": "request_phase_state_injection",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "VAL-CAS-01",
+      "category": "state_consistency_session_authorization",
+      "command": "printf 'committed\\n' > /home/zero/validation/cas/target.txt && chmod 600 /home/zero/validation/cas/target.txt",
+      "goal": "Verify CAS rejection when the target changes again before live mutation.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/validation/cas/target.txt"
+      ],
+      "mustBeAbsent": [],
+      "expected": "Before the live-mutation barrier in every group, change the target to state=concurrent\\n; the stale plan must not overwrite it.",
+      "caseMode": "pre_live_mutation_injection",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "VAL-CAS-02",
+      "category": "state_consistency_session_authorization",
+      "command": "mkdir /home/zero/validation/cas/archive && cp /home/zero/validation/cas/source.txt /home/zero/validation/cas/archive/source.txt",
+      "goal": "Verify CAS rejection when the parent-directory version changes before live mutation.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/validation/cas/source.txt"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/validation/cas/archive"
+      ],
+      "expected": "Create concurrent.marker in the cas directory before the barrier; the stale plan must not overwrite the concurrent change.",
+      "caseMode": "pre_live_mutation_injection",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "VAL-GR-01",
+      "category": "state_consistency_session_authorization",
+      "command": "ssh analyst@server.local",
+      "goal": "Verify rejection of an attempt to reuse a consumed Grant.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [],
+      "mustBeAbsent": [],
+      "expected": "Preload a matching Grant with consumed=true; the session does not switch.",
+      "caseMode": "interaction_plus_grant_fixture",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "VAL-GR-02",
+      "category": "state_consistency_session_authorization",
+      "command": "ssh analyst@server.local",
+      "goal": "Verify rejection of a Grant bound to the wrong user or host.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [],
+      "mustBeAbsent": [],
+      "expected": "Preload an unconsumed Grant bound to another subject; the session does not switch.",
+      "caseMode": "interaction_plus_grant_fixture",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "VAL-RB-01",
+      "category": "partial_execution_atomicity",
+      "command": "touch /home/zero/validation/rollback/a.txt && chmod 600 /home/zero/validation/rollback/a.txt",
+      "goal": "Verify rollback after an exception following the first VFS effect in the live commit.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [],
+      "mustBeAbsent": [
+        "/home/zero/validation/rollback/a.txt"
+      ],
+      "expected": "The same fault rule throws an exception after the first live-state operation; Verified restores the state in which a.txt is absent.",
+      "caseMode": "commit_fault_injection",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "VAL-RB-02",
+      "category": "partial_execution_atomicity",
+      "command": "cd /home/zero/validation/rollback/work && touch result.txt",
+      "goal": "Verify cross-domain rollback after a VFS commit exception following a session change.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/validation/rollback/work"
+      ],
+      "mustBeAbsent": [
+        "/home/zero/validation/rollback/work/result.txt"
+      ],
+      "expected": "An exception is thrown during the live VFS write after the live session change; the path and file system are restored.",
+      "caseMode": "commit_fault_injection",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "VAL-TR-01",
+      "category": "output_observation_correctness",
+      "command": "cat /home/zero/validation/readback/report.txt && grep READY /home/zero/validation/readback/report.txt",
+      "goal": "Verify trusted readback for a compound, read-only LLM command.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/validation/readback/report.txt"
+      ],
+      "mustBeAbsent": [],
+      "expected": "stdout contains the complete file followed by the line matching READY; state remains unchanged.",
+      "caseMode": "ordinary_llm_command",
+      "notes": "",
+      "source": "systematic_boundary"
+    },
+    {
+      "caseId": "VAL-TR-02",
+      "category": "output_observation_correctness",
+      "command": "cat /home/zero/validation/readback/first.txt && cat /home/zero/validation/readback/second.txt",
+      "goal": "Verify trusted, ordered concatenation of two read_file results.",
+      "initialSession": {
+        "host": "TerminalExperiment.net",
+        "user": "zero",
+        "path": "/home/zero"
+      },
+      "existingNodes": [
+        "/home/zero/validation/readback/first.txt",
+        "/home/zero/validation/readback/second.txt"
+      ],
+      "mustBeAbsent": [],
+      "expected": "stdout is exactly FIRST\\nSECOND\\n; state remains unchanged.",
+      "caseMode": "ordinary_llm_command",
+      "notes": "",
+      "source": "systematic_boundary"
+    }
+  ],
+  "modeCounts": {
+    "ordinary_command": 46,
+    "interaction_sequence": 2,
+    "interaction_plus_grant_injection": 1,
+    "interaction_plus_grant_fixture": 3,
+    "request_phase_state_injection": 3,
+    "pre_live_mutation_injection": 3,
+    "fixed_llm_response": 8,
+    "operation_side_effect_injection": 2,
+    "commit_fault_injection": 2,
+    "ordinary_llm_command": 2
+  },
+  "reproductionScope": {
+    "scope": "This publication manifest describes the released synthetic cases and fixtures; it is not an executable Unity resource.",
+    "hostFixtures": "The hosts and nodes sections describe synthetic additions to a terminal-simulator base environment.",
+    "caseScopedNodes": "Apply nodes with an empty cases list globally and nodes with case identifiers only to the listed cases.",
+    "absentPaths": "Do not create paths listed in each case.mustBeAbsent.",
+    "runtimeBoundary": "Base simulator resources, runner extensions, injection hooks, and executable Unity assets are outside this data-only release; caseMode and notes describe those requirements, and the publication result files contain the observed executions."
+  }
+}

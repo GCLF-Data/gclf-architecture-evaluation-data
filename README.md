@@ -160,11 +160,11 @@ Failed commands and false outcome fields are experimental observations and must 
 
 This repository is prepared for double-blind peer review. Author names, affiliations, email addresses, ORCID identifiers, and other author-identifying metadata are therefore not included in this review-stage release. Publication-specific citation metadata may be added after the review process.
 
-## Access and licence
+## License
 
-Access route: public repository.
+The research data and accompanying documentation in this repository are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
 
-No explicit licence has been assigned to this release.
+For this anonymized review-stage release, attribution may be given to "The Authors" together with a link to this repository.
 
 ## Integrity checksums
 
